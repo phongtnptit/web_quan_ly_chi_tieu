@@ -1,4 +1,4 @@
-/* Căn giữa toàn bộ nội dung và làm nổi bật khung đăng ký */
+
 body {
     font-family: Helvetica, Arial, sans-serif;
     background-color: #d4ddd4;
@@ -16,13 +16,13 @@ body {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
-/* Định dạng bảng để các ô nhập liệu đẹp hơn */
+
 table {
     border-collapse: separate;
     border-spacing: 10px;
 }
 
-/* Định dạng các ô input */
+
 input {
     width: 250px;
     padding: 10px;
@@ -31,14 +31,14 @@ input {
     font-size: 16px;
 }
 
-/* Định dạng tiêu đề */
+
 th {
     font-size: 24px;
     color: #1c1e21;
     padding-bottom: 10px;
 }
 
-/* Định dạng nút bấm giống phong cách Facebook */
+
 .button_sign_up {
     width: 100%;
     padding: 10px;
