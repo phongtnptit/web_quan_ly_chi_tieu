@@ -44,6 +44,7 @@
                         <option value="Đi lại">Đi lại</option>
                         <option value="Giải trí">Giải trí</option>
                         <option value="Tiện ích">Tiện ích</option>
+                        <option value="Lương">Lương</option>
                         <option value="Khác">Khác</option>
                     </select>
                 </td>
@@ -68,16 +69,9 @@
 
             <tbody id="tablebody2">
             </tbody>
-
-            <tfoot>
-                <tr>
-                    <td colspan="4">
-                        <button onclick="addexpensemonthly()">Lưu </button>
-                    </td>
-                </tr>
-            </tfoot>
-
         </table>
+
+        <button id="btn-save-monthly" onclick="addexpensemonthly()">Lưu</button>
 
         <h2 id="total_money_month">Tổng số tiền trong tháng: </h2>
 
@@ -85,7 +79,7 @@
             
             <thead>
                 <tr>
-                    <th>Tháng</th>
+                    <th>Ngày</th>
                     <th>Tổng tiền</th>
                 </tr>
             </thead>

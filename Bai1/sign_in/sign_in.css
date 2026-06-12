@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e0f2fe, #f0fdf4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.sign_in {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    width: 100%;
+    max-width: 420px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 16px;
+}
+
+#a1 {
+    color: #1e293b;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-align: center;
+    padding-bottom: 10px;
+    line-height: 1.5;
+    letter-spacing: -0.5px;
+}
+
+.b1 {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    color: #334155;
+    outline: none;
+    background-color: #ffffff;
+    transition: border-color 0.3s ease, background-color 0.3s ease; 
+}
+
+.b1:focus {
+    border-color: #10b981;
+    background-color: #f0fdf4;
+    animation: inputPulse 1.5s infinite ease-in-out;
+}
+
+@keyframes inputPulse {
+    0% {
+        box-shadow: 0 0 0 0px rgba(16, 185, 129, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.15);
+    }
+    100% {
+        box-shadow: 0 0 0 0px rgba(16, 185, 129, 0.4);
+    }
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.sign_in_submit {
+    background-color: #10b981;
+    color: white;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+.sign_in_submit:hover {
+    background-color: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+}
+
+.sign_in_submit:active {
+    transform: translateY(1px);
+}
+
+.sign_up {
+    background-color: transparent;
+    color: #64748b;
+    border: 1.5px solid #cbd5e1;
+    margin-top: -4px;
+}
+
+.sign_up:hover {
+    background-color: #f8fafc;
+    color: #1e293b;
+    border-color: #94a3b8;
+}

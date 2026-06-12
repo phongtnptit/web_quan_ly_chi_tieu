@@ -1,56 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
 
 body {
-    font-family: Helvetica, Arial, sans-serif;
-    background-color: #d4ddd4;
+    background: linear-gradient(135deg, #e0f2fe, #f0fdf4);
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
-    margin: 0;
+    min-height: 100vh;
 }
 
 .sign_ {
-    background-color: white;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    width: 100%;
+    max-width: 450px;
 }
-
 
 table {
+    width: 100%;
     border-collapse: separate;
-    border-spacing: 10px;
+    border-spacing: 0 16px;
 }
-
-
-input {
-    width: 250px;
-    padding: 10px;
-    border: 1px solid #dddfe2;
-    border-radius: 6px;
-    font-size: 16px;
-}
-
 
 th {
-    font-size: 24px;
-    color: #1c1e21;
+    color: #1e293b;
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-align: center;
     padding-bottom: 10px;
+    line-height: 1.5;
+    letter-spacing: -0.5px;
 }
 
+td {
+    color: #475569;
+    font-size: 0.95rem;
+    font-weight: 600;
+    vertical-align: middle;
+}
+
+td:first-child {
+    width: 30%;
+    padding-right: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    color: #334155;
+    outline: none;
+    background-color: #ffffff;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+input:focus {
+    border-color: #10b981;
+    background-color: #f0fdf4;
+    animation: inputPulse 1.5s infinite ease-in-out;
+}
+
+@keyframes inputPulse {
+    0% {
+        box-shadow: 0 0 0 0px rgba(16, 185, 129, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.15);
+    }
+    100% {
+        box-shadow: 0 0 0 0px rgba(16, 185, 129, 0.4);
+    }
+}
 
 .button_sign_up {
     width: 100%;
-    padding: 10px;
-    background-color: #00a400;
+    padding: 14px;
     border: none;
-    border-radius: 6px;
-    color: white;
-    font-size: 18px;
-    font-weight: bold;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
     cursor: pointer;
+    background-color: #10b981;
+    color: white;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+    transition: all 0.2s ease;
 }
 
 .button_sign_up:hover {
-    background-color: #008a00;
+    background-color: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+}
+
+.button_sign_up:active {
+    transform: translateY(1px);
 }
