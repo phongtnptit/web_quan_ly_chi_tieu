@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Chi Tiêu</title>
+    <link rel="stylesheet" href="homepage.css">
+
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>QUẢN LÝ CHI TIÊU CÁ NHÂN</h1>
+
+        <table border="1">
+            <tr>
+                <td>Ngày:</td>
+                <td>Loại chi tiêu:</td>
+                <td>Số tiền:</td>
+                <td>Danh mục</td>
+                <td>Thao tác</td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="date" id="date">
+                </td>
+                
+                <td>
+                    <select  id="expenseType">
+                        <option value="Thu nhập">Thu nhập</option>
+                        <option value="Chi tiêu">Chi tiêu</option>
+                    </select>
+                </td>
+
+                <td>
+                    <input type="number" id="money">
+                </td>
+
+                <td>
+                    <select  id="type">
+                        <option value="" disabled selected>-- Chọn danh mục --</option>
+                        <option value="Ăn uống">Ăn uống</option>
+                        <option value="Đi lại">Đi lại</option>
+                        <option value="Giải trí">Giải trí</option>
+                        <option value="Tiện ích">Tiện ích</option>
+                        <option value="Khác">Khác</option>
+                    </select>
+                </td>
+
+                <td>
+                    <button onclick="addexpensedaily()">Lưu </button>
+                </td>
+            </tr>
+        </table>
+
+        <table id="expenseTable1" border="1">
+            
+            <thead>
+                <tr>
+                    <th>Ngày</th>
+                    <th>Loại chi tiêu</th>
+                    <th>Số tiền</th>
+                    <th>Danh mục</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablebody2">
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="4">
+                        <button onclick="addexpensemonthly()">Lưu </button>
+                    </td>
+                </tr>
+            </tfoot>
+
+        </table>
+
+        <h2 id="total_money_month">Tổng số tiền trong tháng: </h2>
+
+        <table border="1">
+            
+            <thead>
+                <tr>
+                    <th>Tháng</th>
+                    <th>Tổng tiền</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablebody3">
+            </tbody>
+
+        </table>
+    <script src="homepage.js"></script>
+
+</body>
+</html>
