@@ -32,7 +32,6 @@ async function signin() {
         alert(data.message);
 
     }
-    alert(data.message);
 
 }
 
